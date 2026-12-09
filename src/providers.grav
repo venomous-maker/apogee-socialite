@@ -3,7 +3,7 @@
 // (Okta, Auth0, Keycloak, Authentik, Zitadel…). Each endpoint is a public
 // field, so a self-hosted instance (or a test server) can stand in.
 import "std"
-import "apogee-http-client"
+import { Fetch } from "apogee-http-client"
 import "provider.grav"
 
 namespace apogee {

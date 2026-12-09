@@ -8,9 +8,9 @@
 //       ...find or create the user, sign them in...
 //   })
 import "std"
-import "apogee-http"
-import "apogee-session"
-import "apogee-http-client"
+import { Request, Response } from "apogee-http"
+import { Session } from "apogee-session"
+import { ClientResponse, Fetch } from "apogee-http-client"
 
 namespace apogee {
 
@@ -302,7 +302,7 @@ namespace apogee {
         static fn sameText(a: string, b: string) -> bool {
             if (a.length != b.length) { return false; }
             let diff = 0;
-            for (i in 0..a.length) { diff = diff | (Str.charAt(a, i) ^ Str.charAt(b, i)); }
+            for (i in 0..a.length) { diff = diff | (a[i] ^ b[i]); }
             return diff == 0;
         }
         static fn str2(j: JsonValue, key: string) -> string {

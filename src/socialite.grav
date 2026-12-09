@@ -11,7 +11,7 @@
 // In an app's tests, Socialite.fake("github", user) makes the provider skip
 // the round trip: redirect goes straight back to the callback, user() is `user`.
 import "std"
-import "apogee-http"
+import { Request } from "apogee-http"
 import "provider.grav"
 import "providers.grav"
 

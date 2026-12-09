@@ -2,8 +2,8 @@
 // (apogee-package): each provider under services.<name> with a client id is
 // configured (GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, GITHUB_REDIRECT_URI…).
 import "std"
-import "apogee-config"
-import "apogee-package"
+import { Config, Env } from "apogee-config"
+import { ApogeePackage, PackageContext } from "apogee-package"
 import "socialite.grav"
 
 namespace apogee {
