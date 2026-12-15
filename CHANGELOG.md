@@ -6,6 +6,11 @@ compiler versions it builds with.
 
 ## Unreleased
 
+## 0.2.5 (2026-12-15)
+
+- Dependencies moved to their new releases: apogee-http-client 0.3.1. A POST that timed out over a reused
+  connection could be sent twice; it no longer can.
+
 ## 0.2.4 (2026-12-15)
 
 - Dependencies moved to their new releases: apogee-session 0.2.5, apogee-package 0.1.4.
