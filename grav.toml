@@ -8,7 +8,7 @@ apogee-package = "github.com/venomous-maker/apogee-package@v0.1.4"
 apogee-config = "github.com/venomous-maker/apogee-config@v0.2.1"
 apogee-http = "github.com/venomous-maker/apogee-http@v0.3.1"
 apogee-session = "github.com/venomous-maker/apogee-session@v0.2.5"
-apogee-http-client = "github.com/venomous-maker/apogee-http-client@v0.2.0"
+apogee-http-client = "github.com/venomous-maker/apogee-http-client@v0.3.1"
 # (the tests drive the sign-in through the router)
 apogee-container = "github.com/venomous-maker/apogee-container@v0.2.1"
 apogee-routing = "github.com/venomous-maker/apogee-routing@v0.3.1"
