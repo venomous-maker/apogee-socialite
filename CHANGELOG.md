@@ -6,6 +6,19 @@ compiler versions it builds with.
 
 ## Unreleased
 
+### Requirements
+
+- Needs grav 1.24.0 or later, for variadic methods.
+
+### Added
+
+- `setScopes("a", "b")` and `addScopes("a", "b")`: scopes one by one, beside the forms that
+  take a list.
+
+### Changed
+
+- The state is compared, and the PKCE challenge encoded, by the standard library.
+
 ## 0.2.5 (2026-12-15)
 
 - Dependencies moved to their new releases: apogee-http-client 0.3.1. A POST that timed out over a reused
