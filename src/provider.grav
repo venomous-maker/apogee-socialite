@@ -147,7 +147,16 @@ namespace apogee {
             self.scopes = s.copy()
             return self
         }
+        fn setScopes(...s: string) -> OAuthProvider {
+            self.scopes = new Array<string>()
+            for (x in s) { self.scopes.push(x) }
+            return self
+        }
         fn addScopes(s: Array<string>) -> OAuthProvider {
+            for (x in s) { if (!self.scopes.contains(x)) { self.scopes.push(x); } }
+            return self;
+        }
+        fn addScopes(...s: string) -> OAuthProvider {
             for (x in s) { if (!self.scopes.contains(x)) { self.scopes.push(x); } }
             return self;
         }
@@ -288,8 +297,7 @@ namespace apogee {
         }
         // The S256 PKCE challenge of a verifier: base64url(sha256(verifier)).
         static fn challenge(verifier: string) -> string {
-            let b = Base64.encodeBytes(Hex.decodeBytes(Hash.sha256(verifier)));
-            return Str.replace(Str.replace(Str.replace(b, "+", "-"), "/", "_"), "=", "");
+            return Base64.encodeBytesUrl(Hex.decodeBytes(Hash.sha256(verifier)));
         }
         static fn queryString(q: HashMap<string, string>) -> string {
             let parts = new Array<string>();
@@ -300,10 +308,7 @@ namespace apogee {
         }
         // Whether two strings are equal, in time that does not depend on where they differ.
         static fn sameText(a: string, b: string) -> bool {
-            if (a.length != b.length) { return false; }
-            let diff = 0;
-            for (i in 0..a.length) { diff = diff | (a[i] ^ b[i]); }
-            return diff == 0;
+            return Hash.equals(a, b);
         }
         static fn str2(j: JsonValue, key: string) -> string {
             let v = j.get(key);
