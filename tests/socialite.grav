@@ -271,6 +271,10 @@ test "each provider's URLs, scopes and settings" {
     assertEq(gp.get("hd"), "example.test")
     assertEq(stateless(new DiscordProvider("id", "s", "https://a.test/cb").setScopes(["identify"])).get("scope"), "identify")
     assertEq(stateless(new SlackProvider("id", "s", "https://a.test/cb").addScopes(["openid", "team.read"])).get("scope"), "openid team.read")
+    assertEq(stateless(new DiscordProvider("id", "s", "https://a.test/cb").setScopes("identify", "email")).get("scope"), "identify email")
+    assertEq(stateless(new SlackProvider("id", "s", "https://a.test/cb").addScopes("openid", "team.read", "openid")).get("scope"), "openid team.read")
+    // RFC 7636's example (appendix B)
+    assertEq(OAuthProvider.challenge("dBjftJeZ4CVP-mB92K27uhbUJU1p1r_wW1gFWFOEjXk"), "E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM")
     assertEq(stateless(new LinkedInProvider("id", "s", "https://a.test/cb").with({"prompt": "login"})).get("prompt"), "login")
     // from configuration
     Socialite.configure("work", "id", "s", "https://a.test/cb", {"driver": "microsoft", "tenant": "contoso", "scopes": "openid email"})
