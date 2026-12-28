@@ -58,8 +58,8 @@ Your own configuration wins over these defaults.
 ## Settings, per request
 
 ```typescript
-Socialite.driver("github").setScopes(["read:user"]).redirect(req)
-Socialite.driver("google").addScopes(["https://www.googleapis.com/auth/calendar.readonly"])
+Socialite.driver("github").setScopes("read:user").redirect(req)            // or a list
+Socialite.driver("google").addScopes("https://www.googleapis.com/auth/calendar.readonly")
 (Socialite.driver("google") as GoogleProvider).offline().domain("example.com")   // a refresh token; one Workspace domain
 Socialite.driver("slack").with({"team": "T0123"})                                  // extra query parameters
 Socialite.driver("github").stateless().user(req)                                   // no session (no state check, no PKCE)
