@@ -1,8 +1,8 @@
 # grav.lock: exact commits of the installed dependencies (generated; commit this file)
-apogee-package = { source = "github.com/venomous-maker/apogee-package", version = "v0.2.1", commit = "efc98327966eb359f92ff701680e454c36d087c6" }
-apogee-auth = { source = "github.com/venomous-maker/apogee-auth", version = "v0.3.1", commit = "23efd19f5aca673a8839c508c58f410b1a7a5a54" }
+apogee-package = { source = "github.com/venomous-maker/apogee-package", version = "v0.2.2", commit = "b57b36aab67be8cce792308d0aad4f43ff8418f9" }
+apogee-auth = { source = "github.com/venomous-maker/apogee-auth", version = "v0.3.2", commit = "ad8f0de2a8bc3f773e06dd675482d64443c0569c" }
 grav-redis = { source = "github.com/venomous-maker/grav-redis", version = "v0.5.0", commit = "dbd55bc9412af350c3d8cb09e6587080681840b8" }
-grav-db = { source = "github.com/venomous-maker/grav-db", version = "v0.5.0", commit = "5a27c7cb2290299e3a0e06619d5615eccc295d00" }
+grav-db = { source = "github.com/venomous-maker/grav-db", version = "v0.6.0", commit = "84b5a514963c4cc5479d028233063562dae48520" }
 apogee-config = { source = "github.com/venomous-maker/apogee-config", version = "v0.3.1", commit = "ca5d11b06147568088236582faa679e5a239f51e" }
 apogee-http = { source = "github.com/venomous-maker/apogee-http", version = "v0.7.0", commit = "03cbc61f55181a5501ac080bd37e363d546e85ac" }
 apogee-session = { source = "github.com/venomous-maker/apogee-session", version = "v0.3.1", commit = "f1e8f970a358c388f9b9687b16d0732606e6a9d4" }
